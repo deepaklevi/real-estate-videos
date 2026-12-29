@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Real estate videos</title>
+<meta name="claude:search" content="A simple portfolio page of real estate videos. Five vertical property reels sit side by side in columns and play in the page with sound. Deep teal background with a large white title. Also a video editor portfolio or reels showcase.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:#06343a;color:#f4fbfa;font-family:"Red Hat Display",system-ui,sans-serif;overflow-x:clip}
+main{max-width:1600px;margin:auto;padding:clamp(28px,4vw,56px) clamp(16px,3vw,40px)}
+h1{font-size:clamp(36px,5vw,60px);line-height:1.05;letter-spacing:-.02em;margin:0 0 clamp(24px,3vw,40px)}
+.cols{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.4vw,20px)}
+video{width:100%;aspect-ratio:9/16;display:block;background:#000;border-radius:12px}
+video:focus-visible{outline:3px solid #ff7050;outline-offset:3px}
+@media(max-width:1000px){.cols{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.cols{grid-template-columns:minmax(0,1fr);gap:20px}}
+</style></head><body>
+<main><h1>Real estate videos</h1>
+<div class="cols">
+<video src="reel-1.mp4" poster="poster-1.jpg" controls playsinline preload="none" aria-label="Island launch"></video>
+<video src="reel-2.mp4" poster="poster-2.jpg" controls playsinline preload="none" aria-label="Property search"></video>
+<video src="reel-3.mp4" poster="poster-3.jpg" controls playsinline preload="none" aria-label="Budget guide"></video>
+<video src="reel-4.mp4" poster="poster-4.jpg" controls playsinline preload="none" aria-label="Agent traits"></video>
+<video src="reel-5.mp4" poster="poster-5.jpg" controls playsinline preload="none" aria-label="Area verdicts"></video>
+</div></main>
+<script>
+{
+const vids=[...document.querySelectorAll('video')];
+for(const v of vids)v.addEventListener('play',()=>vids.forEach(o=>o!==v&&o.pause()));
+}
+</script></body></html>
